@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Inabass — Systems Engineer, Home Lab, Automation</title>
+  <desc id="desc">Dark gradient banner with a network of connected nodes and a signal waveform.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#111a3a"/>
+      <stop offset="1" stop-color="#0e2a3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="70" r="230" fill="url(#glow)"/>
+  <circle cx="120" cy="300" r="190" fill="url(#glow)" opacity="0.55"/>
+
+  <!-- network -->
+  <g stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.6">
+    <path d="M790 210 L880 130 L970 185 L1060 95"/>
+    <path d="M880 130 L945 70 L1060 95"/>
+    <path d="M790 210 L905 250 L1015 225 L1060 95"/>
+    <path d="M970 185 L1015 225"/>
+  </g>
+  <g>
+    <circle cx="790" cy="210" r="7" fill="#38bdf8"/>
+    <circle cx="880" cy="130" r="10" fill="#818cf8"/>
+    <circle cx="945" cy="70" r="6" fill="#34d399"/>
+    <circle cx="970" cy="185" r="8" fill="#38bdf8"/>
+    <circle cx="1015" cy="225" r="6" fill="#818cf8"/>
+    <circle cx="905" cy="250" r="5" fill="#34d399"/>
+    <circle cx="1060" cy="95" r="12" fill="none" stroke="#34d399" stroke-width="3"/>
+    <circle cx="1060" cy="95" r="4" fill="#34d399"/>
+  </g>
+
+  <!-- waveform -->
+  <path d="M72 252 H170 L196 252 L214 218 L238 282 L258 238 L272 252 H430"
+        fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+  <text x="72" y="104" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif"
+        font-size="76" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">Inabass</text>
+  <rect x="76" y="126" width="118" height="6" rx="3" fill="url(#accent)"/>
+  <text x="74" y="172" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif"
+        font-size="27" font-weight="600" fill="#cbd5e1">Systems Engineer · Home Lab · Automation</text>
+  <text x="74" y="208" font-family="'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif"
+        font-size="19" fill="#94a3b8">Building reliable systems at work — and a slightly over-engineered one at home.</text>
+</svg>
